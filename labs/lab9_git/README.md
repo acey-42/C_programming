@@ -132,14 +132,77 @@
 
 # Оценка 4
 
-![alt text](Screenshots/34_sort.c.png)
+![alt text](Screenshots2/33_switch.png)
 
  1. Перешли на mybranch.
 
-![alt text](Screenshots/34_sort.c.png)
+![alt text](Screenshots2/34_sort.c.png)
 
  2. Файл изменён.
 
-![alt text](35_diff.png)
+![alt text](Screenshots2/35_diff.png)
 
- 3. Показывает добавленные строки main() со знаком +.
+ 3. Показывает добавленные строки main() со знаком + и убраные со знаком -.
+
+![alt text](Screenshots2/36_diff.png)
+
+4. Пусто, так как в stage ещё ничего не добавлено.
+
+![alt text](Screenshots2/37_add_diff.png)
+
+5-6. Изменение перенесено в stage. Пусто: рабочая папка совпадает с индексом.
+
+![alt text](Screenshots2/38_diff.png)
+
+7. Виден добавленный main(). --staged сравнивает индекс с последним коммитом.
+
+![alt text](Screenshots2/39_sort.c_diff.png)
+
+8-9. Появилась новая правка, которой нет в индексе. Виден только факт удаления числа.
+
+![alt text](Screenshots2/40_diff.png)
+
+10. По-прежнему виден весь добавленный main() с массивом из трёх чисел.
+
+11. У файла есть две версии: проиндексированная и более новая в рабочей папке.
+
+![alt text](Screenshots2/41_status.png)
+
+12. sort.c указан дважды: в Changes to be committed и в Changes not staged for commit.
+
+![alt text](Screenshots2/42_restore.png)
+
+13. Файл убран из индекса. Содержимое файла не изменилось, правки остались.
+
+![alt text](Screenshots2/43_status.png)
+
+14. sort.c теперь один раз, в Changes not staged, и содержит обе правки сразу.
+
+![alt text](Screenshots2/44_add_commit_log.png)
+
+15-16. Закоммичена версия с массивом из двух чисел. Новый коммит сверху, HEAD -> mybranch.
+
+![alt text](Screenshots2/45_sort.c.png)
+
+17-18. Файл снова изменён, но не добавлен в индекс. В main() видна строка с printf. 
+
+![alt text](Screenshots2/46_status.png)
+
+19. sort.c в Changes not staged for commit как modified.
+
+![alt text](Screenshots2/47_restore.png)
+
+20. Файл возвращён к версии из последнего коммита, правка с printf потеряна.
+
+![alt text](Screenshots2/48_sort.c.png)
+
+21. Строки с printf нет.
+
+![alt text](Screenshots2/49_status.png)
+
+22. Нечего коммитить.
+
+![alt text](Screenshots2/50_push.png)
+
+23. Ветка mybranch с новым коммитом отправлена на GitHub.
+
