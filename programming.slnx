@@ -1,9 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="laba8/laba8.vcxproj" Id="b48d850f-1341-4d36-81d5-09f135ef64a2" />
-  <Project Path="part1/part1.vcxproj" Id="21e6d10e-501f-4a45-898b-02b02febb5fc" />
-  <Project Path="programming/programming.vcxproj" Id="6b0fee17-711c-4270-bcf5-3cbee66f1ff9" />
-</Solution>
