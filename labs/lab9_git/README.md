@@ -269,3 +269,56 @@
 
 18-19. Обновлённая main отправлена на GitHub. Отчёт со скриншотами лежит в удалённом репозитории. 
 
+# Оценка 5
+
+![alt text](Screenshots/76_branch.png)
+
+1. Создана ветка branch1
+
+![alt text](Screenshots/77_echo_add_commit.png)
+
+2-3. В branch1 создан file.txt с текстом. Изменение зафиксировано в branch1.
+
+![alt text](Screenshots/78_switch_echo.png)
+
+4. На main файла file.txt ещё нет (он есть только в branch1). Создаём одноимённый файл с другим текстом.
+
+![alt text](Screenshots/79_add_commit.png)
+
+5. Теперь обе ветки независимо создали file.txt с разным содержимым.
+
+![alt text](Screenshots/80_log.png)
+
+6. История разошлась на две линии от общего коммита: у branch1 и main разные последние коммиты.
+
+![alt text](Screenshots/81_merge.png)
+
+7. Git сообщает CONFLICT (add/add): Merge conflict in file.txt и Automatic merge failed. Обе ветки добавили файл с разным текстом, автоматически выбрать версию git не может.
+
+![alt text](Screenshots/82_status.png)
+
+8. You have unmerged paths, файл в разделе Unmerged paths как both added: file.txt. Слияние приостановлено до разрешения конфликта.
+
+![alt text](Screenshots/83_cat.png)
+
+9.1. <<<<<<< HEAD	Начало конфликтного блока. Строка между <<<<<<< HEAD и =======	Версия из текущей ветки (main).
+=======	Разделитель двух версий.
+Строка между ======= и >>>>>>> branch1	Версия из вливаемой ветки (branch1).>>>>>>> branch1	Конец конфликтного блока. 
+
+![alt text](Screenshots/84_result.png)
+![alt text](Screenshots/85_result.png)
+
+
+9.2. Я открыл файл в VSCode, выбрал *Accept Both Changes* и убедился, что маркеры удалены:
+
+![alt text](Screenshots/86_add_commit.png)
+
+9.3 После этого добавил файл в индекс и закоммитил. 
+
+![alt text](Screenshots/87_log.png)
+
+10. git log --oneline --graph показывает, что история двух веток сошлась в merge-коммите ba57507. branch1 и main развивались независимо (в каждой по два коммита с file.txt), а слияние объединило их в main. Конфликт в file.txt разрешён вручную.
+
+![alt text](Screenshots/88_push.png)
+
+11. Всё сделано!
